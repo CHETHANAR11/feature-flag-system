@@ -6,10 +6,11 @@ import superRouters from "./routes/superAdminRoutes.js";
 import authRoutes from "./routes/authRoutes.js";
 import featureFlagRoutes from "./routes/featureFlagRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
+import cors from "cors";
 
 dotenv.config();
 const app = express();
-
+app.use(cors());
 app.use(express.json());
 
 app.use("/api/super-admin",superRouters);

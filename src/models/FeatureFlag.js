@@ -3,10 +3,9 @@ import mongoose from "mongoose";
 const featureFlagSchema = new mongoose.Schema(
   {
     featureKey: {
-      type: String,
-      required: true,
-      unique:true
-    },
+    type: String,
+    required: true
+},
     enabled: {
       type: Boolean,
       default: false,
